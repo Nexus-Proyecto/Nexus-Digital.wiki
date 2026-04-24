@@ -91,4 +91,4 @@ Nombre del proyecto: Nexus Digital
 * Se priorizan funcionalidades principales.
 
 ### Próxima Reunión
-Miércoles 25 de Abril 10.00 hs. Control de avance 
+Lunes 27 de Abril 10.00 hs. Control de avance 
