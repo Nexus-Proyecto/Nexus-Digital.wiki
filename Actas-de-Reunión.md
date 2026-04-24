@@ -58,6 +58,8 @@ Miércoles 22 de Abril 19:30 hs. Control de avance
 
 
 
+
+
 ## **Reunión N°: 2 - Nexus Digital**
 
 Fecha: 22, Abril, 2026
@@ -88,5 +90,5 @@ Nombre del proyecto: Nexus Digital
 * Se establece que cada integrante seleccionará tareas desde el backlog y las moverá a “En progreso” al comenzar su desarrollo.
 * Se priorizan funcionalidades principales.
 
-### Próxima Reunión**
+### Próxima Reunión
 Miércoles 25 de Abril 10.00 hs. Control de avance 
