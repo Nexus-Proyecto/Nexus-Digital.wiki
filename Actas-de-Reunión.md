@@ -1,13 +1,13 @@
 # Actas de Reunión
 
-## Reunión N°: 1 - Nexus Digital
+## **Reunión N°: 1 - Nexus Digital**
 
 **Fecha:** 18, Abril, 2026
 **Horario de inicio y fin:** 19:30 a 20:30
 **Modalidad:** Google Meet
 **Nombre del proyecto:** Nexus Digital
 
-### **Participantes y roles**
+### Participantes y roles
 
 Griselda Leonor Aguirre
 Juan Ignacio Alonso
@@ -17,14 +17,14 @@ Maria Soledad Scarlata
 Augusto Andrés Raffaeli
 
 
-### **Temas tratados**
+### Temas tratados
 
 * Identificación de los puntos de dolor (pain point)
 * Definición de Solución (plataforma web de compra/venta local)
 * Primer listado de requerimientos
 
 
-### **Decisiones **
+### Decisiones 
 
 * Se define trabajar sobre una plataforma de compra y venta local.
 * Se acuerda utilizar Trello como herramienta de gestión del tablero Kanban para organizar tareas y seguimiento del proyecto.
@@ -32,7 +32,7 @@ Augusto Andrés Raffaeli
 * Se establece la metodología de trabajo colaborativo con asignación de tareas por integrante.
 
 
-###** Tareas asignadas**
+### Tareas asignadas
 Se organizan las tareas en áreas generales:
 
 **Frontend:**
@@ -53,11 +53,12 @@ Griselda Leonor Aguirre
 (Redactar actas de reunión) 18/04/ en progreso
 Completar README (Límite 25/04)
 
-### **Próxima Reunión**
+### Próxima Reunión
 Miércoles 22 de Abril 19:30 hs. Control de avance 
 
 
-## Reunión N°: 2 - Nexus Digital
+
+## **Reunión N°: 2 - Nexus Digital**
 
 Fecha: 22, Abril, 2026
 Horario de inicio y fin: 19:30 a 20:30
