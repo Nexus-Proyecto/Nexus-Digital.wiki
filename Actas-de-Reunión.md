@@ -36,12 +36,12 @@ Augusto Andrés Raffaeli
 Se organizan las tareas en áreas generales:
 
 **Frontend:**
-Juan Ignacio Alonso
-Maria Agustina Alonzo
+Juan Ignacio Alonso -
+Maria Agustina Alonzo -
 Yohana Eugenia Grosso
 
 **Backend**
-Maria Soledad Scarlata
+Maria Soledad Scarlata -
 Augusto Andrés Raffaeli
 
 
@@ -69,8 +69,9 @@ Nombre del proyecto: Nexus Digital
 
 ### **Temas tratados**
 
-* Revisión de tablero
-* Ajustes de nombres de tareas con RF
+* Creación y revisión de tablero
+* Ajustes de nombres de las tareas con RF
+* División de tareas
 
 ### **Decisiones**
 
