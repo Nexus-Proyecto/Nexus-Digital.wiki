@@ -58,6 +58,8 @@ Miércoles 22 de Abril 19:30 hs. Control de avance
 
 
 
+***
+
 
 
 ## **Reunión N°: 2 - Nexus Digital**
@@ -93,3 +95,5 @@ Nombre del proyecto: Nexus Digital
 
 ### Próxima Reunión
 Lunes 27 de Abril 10.00 hs. Control de avance 
+
+***
