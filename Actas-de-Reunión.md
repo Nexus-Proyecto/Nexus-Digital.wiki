@@ -9,12 +9,12 @@
 
 ### Participantes y roles
 
-Griselda Leonor Aguirre
-Juan Ignacio Alonso
-Maria Agustina Alonzo
-Yohana Eugenia Grosso
-Maria Soledad Scarlata
-Augusto Andrés Raffaeli
+* Griselda Leonor Aguirre
+* Juan Ignacio Alonso
+* Maria Agustina Alonzo
+* Yohana Eugenia Grosso
+* Maria Soledad Scarlata
+* Augusto Andrés Raffaeli
 
 
 ### Temas tratados
