@@ -8,12 +8,12 @@
 - Creación README
 
 Responsables:
-- Frontend:
+- **Frontend**:
 * María Agustina Alonzo
 * Juan Ignacio Alonso   
 * Yohana Eugenia Grosso 
 
-- Backend:
+-** Backend**:
 * Griselda Leonor Aguirre  
 * Scarlata María Soledad  
 * Augusto Andrés Raffaeli 
