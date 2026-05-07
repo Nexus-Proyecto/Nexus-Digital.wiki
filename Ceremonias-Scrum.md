@@ -4,9 +4,9 @@
 7 al 11 de Mayo de 2026
 
 ## Sprint Planning
-Horario: 19.30 a 20.15
-Día: 06/05/2026
-Formato: virtual por Meet
+* Horario: 19.30 a 20.15
+* Día: 06/05/2026
+* Formato: virtual por Meet
 
 ### Sprint 0
 - Configuración Angular
