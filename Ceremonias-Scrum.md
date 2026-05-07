@@ -21,8 +21,6 @@
 
 
 ---
-## Sprint Planning
-
 ### Tareas Frontend
 - Diseñar estructura modular de carpetas en Angular.
 - Definir componentes principales de la aplicación.
