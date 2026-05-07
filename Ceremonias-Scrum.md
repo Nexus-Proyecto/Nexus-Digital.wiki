@@ -8,14 +8,9 @@
 * Día: 06/05/2026
 * Formato: virtual por Meet
 
-### Sprint 0
-- Configuración Angular
-- Configuración Django
-- Creación README
-
-Responsables:
+## Responsables:
 - **Frontend**:
-* María Agustina Alonzo
+* María Agustina Alonzo(Scrum Master)
 * Juan Ignacio Alonso   
 * Yohana Eugenia Grosso 
 
