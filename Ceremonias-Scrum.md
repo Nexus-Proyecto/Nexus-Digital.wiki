@@ -13,7 +13,7 @@ Responsables:
 * Juan Ignacio Alonso   
 * Yohana Eugenia Grosso 
 
--** Backend**:
+- **Backend**:
 * Griselda Leonor Aguirre  
 * Scarlata María Soledad  
 * Augusto Andrés Raffaeli 
