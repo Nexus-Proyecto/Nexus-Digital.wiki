@@ -9,14 +9,14 @@
 
 Responsables:
 - Frontend:
-María Agustina Alonzo
-Juan Ignacio Alonso   
-Yohana Eugenia Grosso 
+* María Agustina Alonzo
+* Juan Ignacio Alonso   
+* Yohana Eugenia Grosso 
 
 - Backend:
-Griselda Leonor Aguirre  
-Scarlata María Soledad  
-Augusto Andrés Raffaeli 
+* Griselda Leonor Aguirre  
+* Scarlata María Soledad  
+* Augusto Andrés Raffaeli 
 
 
 ---
