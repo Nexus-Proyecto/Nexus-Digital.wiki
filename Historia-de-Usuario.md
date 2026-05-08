@@ -28,7 +28,7 @@ para administrar las publicaciones dentro de la plataforma.
 
 #### Criterios de aceptación
 - El usuario puede cargar nombre, descripción, precio y stock.
-- El sistema permite editar productos existentes.
+- El sistema permite editar productos.
 - El sistema permite eliminar productos publicados.
 - Los cambios realizados se reflejan correctamente en la plataforma.
 
