@@ -4,6 +4,7 @@ En esta sección se presentan las historias de usuario del proyecto Nexus Digita
 
 Cada historia describe una necesidad del usuario, junto con sus criterios de aceptación, permitiendo organizar y planificar las funcionalidades del proyecto bajo una metodología ágil Scrum.
 
+[Historias de Usuario](https://docs.google.com/spreadsheets/d/1T1rxQKX3y8JrRFF_o8DLHEWEdfMxHyzJ/edit?gid=1746160461#gid=1746160461)
 
 
 ### US 01 - Registro e inicio de sesión
