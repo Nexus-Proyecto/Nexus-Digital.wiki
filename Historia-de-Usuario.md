@@ -1,4 +1,4 @@
-# Historias de Usuario
+### Historias de Usuario
 
 En esta sección se presentan las historias de usuario del proyecto Nexus Digital, elaboradas a partir de los requerimientos funcionales definidos para el sistema.
 
