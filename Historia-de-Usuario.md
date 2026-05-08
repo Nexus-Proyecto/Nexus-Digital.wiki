@@ -4,6 +4,8 @@ En esta sección se presentan las historias de usuario del proyecto Nexus Digita
 
 Cada historia describe una necesidad del usuario, junto con sus criterios de aceptación, permitiendo organizar y planificar las funcionalidades del proyecto bajo una metodología ágil Scrum.
 
+
+
 ### HU01 - Registro e inicio de sesión
 
 Como usuario de la plataforma,  
@@ -15,6 +17,7 @@ para acceder a las funcionalidades personalizadas del sistema.
 - El sistema valida que el email no esté registrado previamente.
 - El usuario puede iniciar sesión con credenciales válidas.
 - El sistema muestra mensajes de error ante datos incorrectos.
+
 
 ### HU02 - Gestión de productos
 
@@ -28,6 +31,7 @@ para administrar las publicaciones dentro de la plataforma.
 - El sistema permite eliminar productos publicados.
 - Los cambios realizados se reflejan correctamente en la plataforma.
 
+
 ### HU03 - Búsqueda de productos
 
 Como comprador,  
@@ -39,6 +43,7 @@ para encontrar productos de manera rápida y organizada.
 - El sistema permite filtrar por categoría.
 - El sistema permite filtrar por rango de precios.
 - La búsqueda muestra resultados que coinciden.
+
 
 ### HU04 - Gestión del carrito
 
@@ -52,6 +57,7 @@ para gestionar mi compra antes de confirmarla.
 - El sistema permite eliminar productos del carrito.
 - El carrito actualiza automáticamente el subtotal y total.
 
+
 ### HU05 - Confirmación de compra
 
 Como comprador,  
@@ -64,6 +70,7 @@ para generar una orden de compra correctamente.
 - El sistema registra la compra realizada.
 - El sistema descuenta el stock correspondiente???
 
+
 ### HU06 - Historial de compras
 
 Como usuario,  
@@ -75,6 +82,7 @@ para consultar las operaciones realizadas anteriormente.
 - El sistema muestra fecha, productos y total de cada compra.
 - El historial se ordena cronológicamente????
 
+
 ### HU07 - Visualización de productos
 
 Como comprador,  
@@ -85,6 +93,7 @@ para conocer sus características antes de comprar.
 - El sistema muestra descripción del producto.
 - El sistema muestra precio y disponibilidad.
 - El sistema muestra información actualizada del stock???
+
 
 ### HU08 - Resumen del carrito
 
