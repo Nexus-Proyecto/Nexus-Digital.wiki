@@ -6,7 +6,7 @@ Cada historia describe una necesidad del usuario, junto con sus criterios de ace
 
 
 
-### HU01 - Registro e inicio de sesión
+### US 01 - Registro e inicio de sesión
 
 Como usuario de la plataforma,  
 quiero registrarme e iniciar sesión con mis credenciales,  
@@ -19,7 +19,7 @@ para acceder a las funcionalidades personalizadas del sistema.
 - El sistema muestra mensajes de error ante datos incorrectos.
 
 
-### HU02 - Gestión de productos
+### US 02 - Gestión de productos
 
 Como vendedor,  
 quiero crear, editar y eliminar productos,  
@@ -32,7 +32,7 @@ para administrar las publicaciones dentro de la plataforma.
 - Los cambios realizados se reflejan correctamente en la plataforma.
 
 
-### HU03 - Búsqueda de productos
+### US 03 - Búsqueda de productos
 
 Como comprador,  
 quiero buscar productos por nombre y aplicar filtros,  
@@ -45,7 +45,7 @@ para encontrar productos de manera rápida y organizada.
 - La búsqueda muestra resultados que coinciden.
 
 
-### HU04 - Gestión del carrito
+### US 04 - Gestión del carrito
 
 Como comprador,  
 quiero agregar productos al carrito y modificar sus cantidades,  
@@ -58,7 +58,7 @@ para gestionar mi compra antes de confirmarla.
 - El carrito actualiza automáticamente el subtotal y total.
 
 
-### HU05 - Confirmación de compra
+### US 05 - Confirmación de compra
 
 Como comprador,  
 quiero confirmar la compra de los productos seleccionados,  
@@ -71,7 +71,7 @@ para generar una orden de compra correctamente.
 - El sistema descuenta el stock correspondiente???
 
 
-### HU06 - Historial de compras
+### US 06 - Historial de compras
 
 Como usuario,  
 quiero visualizar mi historial de compras,  
@@ -83,7 +83,7 @@ para consultar las operaciones realizadas anteriormente.
 - El historial se ordena cronológicamente????
 
 
-### HU07 - Visualización de productos
+### US 07 - Visualización de productos
 
 Como comprador,  
 quiero visualizar el detalle de un producto,  
@@ -95,7 +95,7 @@ para conocer sus características antes de comprar.
 - El sistema muestra información actualizada del stock???
 
 
-### HU08 - Resumen del carrito
+### US 08 - Resumen del carrito
 
 Como comprador,  
 quiero visualizar el resumen del carrito antes de finalizar la compra,  
