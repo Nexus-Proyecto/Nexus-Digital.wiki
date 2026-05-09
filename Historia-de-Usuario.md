@@ -33,8 +33,7 @@ quiero iniciar sesión con mi correo electrónico y contraseña para acceder a m
 
 ### US 03 - Gestión de productos
 
-Como vendedor,  
-quiero crear, editar y eliminar productos, para administrar las publicaciones dentro de la plataforma.
+Como **vendedor**, quiero crear, editar y eliminar productos, para administrar las publicaciones dentro de la plataforma.
 
 #### Criterios de aceptación
 - El usuario puede cargar nombre, descripción, precio y stock.
