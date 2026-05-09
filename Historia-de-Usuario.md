@@ -34,8 +34,7 @@ quiero iniciar sesión con mi correo electrónico y contraseña para acceder a m
 ### US 03 - Gestión de productos
 
 Como vendedor,  
-quiero crear, editar y eliminar productos,  
-para administrar las publicaciones dentro de la plataforma.
+quiero crear, editar y eliminar productos, para administrar las publicaciones dentro de la plataforma.
 
 #### Criterios de aceptación
 - El usuario puede cargar nombre, descripción, precio y stock.
@@ -46,9 +45,7 @@ para administrar las publicaciones dentro de la plataforma.
 
 ### US 04 - Búsqueda de productos
 
-Como comprador,  
-quiero buscar productos por nombre y aplicar filtros,  
-para encontrar productos de manera rápida y organizada.
+Como comprador, quiero buscar productos por nombre y aplicar filtros, para encontrar productos de manera rápida y organizada.
 
 #### Criterios de aceptación
 - El usuario puede buscar productos por nombre.
@@ -59,9 +56,7 @@ para encontrar productos de manera rápida y organizada.
 
 ### US 05 - Gestión del carrito
 
-Como comprador,  
-quiero agregar productos al carrito y modificar sus cantidades,  
-para gestionar mi compra antes de confirmarla.
+Como comprador, quiero agregar productos al carrito y modificar sus cantidades, para gestionar mi compra antes de confirmarla.
 
 #### Criterios de aceptación
 - El usuario puede agregar productos al carrito.
@@ -72,9 +67,7 @@ para gestionar mi compra antes de confirmarla.
 
 ### US 06 - Confirmación de compra
 
-Como comprador,  
-quiero confirmar la compra de los productos seleccionados,  
-para generar una orden de compra correctamente.
+Como comprador, quiero confirmar la compra de los productos seleccionados, para generar una orden de compra correctamente.
 
 #### Criterios de aceptación
 - El sistema genera una orden de compra.
@@ -85,9 +78,7 @@ para generar una orden de compra correctamente.
 
 ### US 07 - Historial de compras
 
-Como usuario,  
-quiero visualizar mi historial de compras,  
-para consultar las operaciones realizadas anteriormente.
+Como usuario, quiero visualizar mi historial de compras, para consultar las operaciones realizadas anteriormente.
 
 #### Criterios de aceptación
 - El usuario puede acceder al historial de compras.
@@ -97,9 +88,7 @@ para consultar las operaciones realizadas anteriormente.
 
 ### US 08 - Visualización de productos
 
-Como comprador,  
-quiero visualizar el detalle de un producto,  
-para conocer sus características antes de comprar.
+Como comprador, quiero visualizar el detalle de un producto, para conocer sus características antes de comprar.
 
 #### Criterios de aceptación
 - El sistema muestra descripción del producto.
@@ -109,9 +98,7 @@ para conocer sus características antes de comprar.
 
 ### US 09 - Resumen del carrito
 
-Como comprador,  
-quiero visualizar el resumen del carrito antes de finalizar la compra,  
-para verificar el total y los productos seleccionados.
+Como comprador, quiero visualizar el resumen del carrito antes de finalizar la compra, para verificar el total y los productos seleccionados.
 
 #### Criterios de aceptación
 - El sistema muestra listado de productos agregados.
