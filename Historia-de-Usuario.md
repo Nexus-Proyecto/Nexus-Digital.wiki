@@ -7,20 +7,31 @@ En esta sección se presentan las historias de usuario del proyecto Nexus Digita
 [Historias de Usuario](https://docs.google.com/spreadsheets/d/1T1rxQKX3y8JrRFF_o8DLHEWEdfMxHyzJ/edit?gid=1746160461#gid=1746160461)
 
 
-### US 01 - Registro e inicio de sesión
+### US 01 - Registro de usuario:
+Como visitante, 
+quiero registrarme en la plataforma para crear una cuenta y acceder a las funcionalidades del sistema.
 
-Como usuario de la plataforma,  
-quiero registrarme e iniciar sesión con mis credenciales,  
-para acceder a las funcionalidades personalizadas del sistema.
 
 #### Criterios de aceptación
-- El usuario puede registrarse ingresando nombre, email y contraseña.
-- El sistema valida que el email no esté registrado previamente.
-- El usuario puede iniciar sesión con credenciales válidas.
-- El sistema muestra mensajes de error ante datos incorrectos.
+- El usuario puede ingresar sus datos personales.
+- El sistema valida que el email no exista.
+- El registro se realiza correctamente.
+- El sistema muestra mensajes de validación. 
 
 
-### US 02 - Gestión de productos
+### US 02 - Inicio de sesión:
+Como usuario registrado, 
+quiero iniciar sesión con mi correo electrónico y contraseña para acceder a mi cuenta de forma segura.
+
+
+#### Criterios de aceptación
+- El usuario puede ingresar email y contraseña.
+- El sistema valida credenciales.
+- El sistema permite el acceso correctamente
+- El sistema muestra errores ante datos inválidos.
+
+
+### US 03 - Gestión de productos
 
 Como vendedor,  
 quiero crear, editar y eliminar productos,  
@@ -33,7 +44,7 @@ para administrar las publicaciones dentro de la plataforma.
 - Los cambios realizados se reflejan correctamente en la plataforma.
 
 
-### US 03 - Búsqueda de productos
+### US 04 - Búsqueda de productos
 
 Como comprador,  
 quiero buscar productos por nombre y aplicar filtros,  
@@ -46,7 +57,7 @@ para encontrar productos de manera rápida y organizada.
 - La búsqueda muestra resultados que coinciden.
 
 
-### US 04 - Gestión del carrito
+### US 05 - Gestión del carrito
 
 Como comprador,  
 quiero agregar productos al carrito y modificar sus cantidades,  
@@ -59,7 +70,7 @@ para gestionar mi compra antes de confirmarla.
 - El carrito actualiza automáticamente el subtotal y total.
 
 
-### US 05 - Confirmación de compra
+### US 06 - Confirmación de compra
 
 Como comprador,  
 quiero confirmar la compra de los productos seleccionados,  
@@ -72,7 +83,7 @@ para generar una orden de compra correctamente.
 - El sistema descuenta el stock correspondiente???
 
 
-### US 06 - Historial de compras
+### US 07 - Historial de compras
 
 Como usuario,  
 quiero visualizar mi historial de compras,  
@@ -84,7 +95,7 @@ para consultar las operaciones realizadas anteriormente.
 - El historial se ordena cronológicamente????
 
 
-### US 07 - Visualización de productos
+### US 08 - Visualización de productos
 
 Como comprador,  
 quiero visualizar el detalle de un producto,  
@@ -96,7 +107,7 @@ para conocer sus características antes de comprar.
 - El sistema muestra información actualizada del stock???
 
 
-### US 08 - Resumen del carrito
+### US 09 - Resumen del carrito
 
 Como comprador,  
 quiero visualizar el resumen del carrito antes de finalizar la compra,  
