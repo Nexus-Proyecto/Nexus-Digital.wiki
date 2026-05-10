@@ -13,10 +13,10 @@ quiero registrarme en la plataforma para crear una cuenta y acceder a las funcio
 
 
 #### Criterios de aceptación
-- El usuario puede ingresar sus datos personales.
-- El sistema valida que el email no exista.
-- El registro se realiza correctamente.
-- El sistema muestra mensajes de validación. 
+- Registro exitoso dado que el usuario se encuentra en el formulario de registro cuando completa todos los campos obligatorios con datos válidos entonces el sistema registra la cuenta correctamente y permite iniciar sesión.
+- Campos obligatorios incompletos dado que el usuario accede al formulario de registro cuando intenta registrarse dejando campos obligatorios vacíos entonces el sistema muestra mensajes de validación y no permite completar el registro.
+- Correo ya registrado dado que el usuario intenta registrarse con un correo existente cuando envía el formulario de registro entonces el sistema informa que el correo ya está registrado y bloquea el registro duplicado.
+ 
 
 
 ### US 02 - Inicio de sesión:
