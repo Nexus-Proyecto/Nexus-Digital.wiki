@@ -104,6 +104,7 @@ Como usuario, quiero visualizar mi historial de compras, para consultar las oper
 #### Criterios de aceptación
 **CA- 01** Visualizar historial de compras dado que el usuario inició sesión en la plataforma
  cuando accede a la sección “Historial de compras” entonces el sistema muestra todas las compras realizadas anteriormente.
+
 **CA- 02** Visualizar detalle de compras dado que el usuario consulta una compra realizada cuando selecciona una orden específica
  entonces el sistema muestra fecha, productos comprados y total de la operación.
 
@@ -115,13 +116,12 @@ Como usuario, quiero visualizar mi historial de compras, para consultar las oper
 Como comprador, quiero visualizar el detalle de un producto, para conocer sus características antes de comprar.
 
 #### Criterios de aceptación
-**CA- 01** Ver detalle de producto dado que el comprador navega por la plataforma cuando selecciona un producto
- entonces el sistema muestra nombre, descripción, precio y disponibilidad.
-**CA- 02** Mostrar disponibilidad de stock dado que el comprador accede al detalle de un producto
- cuando consulta la información disponible
+**CA- 01** Ver detalle de producto dado que el comprador navega por la plataforma cuando selecciona un producto entonces el sistema muestra nombre, descripción, precio y disponibilidad.
+
+**CA- 02** Mostrar disponibilidad de stock dado que el comprador accede al detalle de un producto cuando consulta la información disponible
  entonces el sistema muestra el stock actualizado del producto.
-**CA- 03** Producto sin stock dado que un producto no posee stock disponible
- cuando el comprador visualiza el detalle entonces el sistema informa que el producto se encuentra agotado.
+
+**CA- 03** Producto sin stock dado que un producto no posee stock disponible cuando el comprador visualiza el detalle entonces el sistema informa que el producto se encuentra agotado.
 
 
 ***
@@ -131,10 +131,10 @@ Como comprador, quiero visualizar el detalle de un producto, para conocer sus ca
 Como comprador, quiero visualizar el resumen del carrito antes de finalizar la compra, para verificar el total y los productos seleccionados.
 
 #### Criterios de aceptación
-**CA- 01** Visualizar resumen de compra dado que el comprador tiene productos agregados al carrito
- cuando accede al resumen del carrito entonces el sistema muestra listado de productos, cantidades y subtotal.
+**CA- 01** Visualizar resumen de compra dado que el comprador tiene productos agregados al carrito cuando accede al resumen del carrito entonces el sistema muestra listado de productos, cantidades y subtotal.
+
 **CA- 02** Cálculo automático del total dado que existen productos cargados en el carrito cuando el comprador modifica cantidades o elimina productos entonces el sistema recalcula automáticamente el total de la compra.
-**CA- 03** Continuar o cancelar compra dado que el comprador visualiza el resumen del carrito
- cuando decide continuar o cancelar la compra
+
+**CA- 03** Continuar o cancelar compra dado que el comprador visualiza el resumen del carrito cuando decide continuar o cancelar la compra
  entonces el sistema permite avanzar al proceso de pago o regresar a la tienda.
 ***
