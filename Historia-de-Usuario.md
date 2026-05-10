@@ -25,10 +25,10 @@ quiero iniciar sesión con mi correo electrónico y contraseña para acceder a m
 
 
 #### Criterios de aceptación
-- El usuario puede ingresar email y contraseña.
-- El sistema valida credenciales.
-- El sistema permite el acceso correctamente
-- El sistema muestra errores ante datos inválidos.
+- Inicio de sesión exitoso dado que el usuario posee una cuenta registrada cuando ingresa correctamente su correo y contraseña entonces el sistema permite el acceso a su cuenta.
+- Credenciales incorrectas: dado que el usuario se encuentra en el formulario de inicio de sesión cuando ingresa credenciales inválidas entonces el sistema muestra un mensaje de error y deniega el acceso.
+- Usuario no registrado dado que el usuario no posee una cuenta registrada cuando intenta iniciar sesión entonces el sistema informa que el usuario no existe y recomienda registrarse.
+
 
 
 ### US 03 - Gestión de productos
@@ -36,10 +36,9 @@ quiero iniciar sesión con mi correo electrónico y contraseña para acceder a m
 Como vendedor, quiero crear, editar y eliminar productos, para administrar las publicaciones dentro de la plataforma.
 
 #### Criterios de aceptación
-- El usuario puede cargar nombre, descripción, precio y stock.
-- El sistema permite editar productos.
-- El sistema permite eliminar productos publicados.
-- Los cambios realizados se reflejan correctamente en la plataforma.
+-Creación de producto dado que el vendedor accede al formulario de publicación cuando completa nombre, descripción, precio y stock del producto entonces el sistema registra el producto y lo publica correctamente.
+- Edición de producto dado que el vendedor posee productos publicados cuando modifica la información de un producto existente entonces el sistema actualiza los datos correctamente.
+-  Eliminación de producto dado que el vendedor posee productos publicados cuando selecciona la opción eliminar producto entonces el sistema elimina la publicación correctamente.
 
 
 ### US 04 - Búsqueda de productos
@@ -47,10 +46,9 @@ Como vendedor, quiero crear, editar y eliminar productos, para administrar las p
 Como comprador, quiero buscar productos por nombre y aplicar filtros, para encontrar productos de manera rápida y organizada.
 
 #### Criterios de aceptación
-- El usuario puede buscar productos por nombre.
-- El sistema permite filtrar por categoría.
-- El sistema permite filtrar por rango de precios.
-- La búsqueda muestra resultados que coinciden.
+- Búsqueda por nombre dado que el comprador accede al catálogo de productos cuando ingresa el nombre de un producto en el buscador entonces el sistema muestra resultados coincidentes.
+- Filtrado por categoría dado que el comprador visualiza productos disponibles cuando aplica un filtro por categoría entonces el sistema muestra únicamente productos de esa categoría.
+
 
 
 ### US 05 - Gestión del carrito
@@ -58,10 +56,11 @@ Como comprador, quiero buscar productos por nombre y aplicar filtros, para encon
 Como comprador, quiero agregar productos al carrito y modificar sus cantidades, para gestionar mi compra antes de confirmarla.
 
 #### Criterios de aceptación
-- El usuario puede agregar productos al carrito.
-- El sistema permite modificar cantidades.
-- El sistema permite eliminar productos del carrito.
-- El carrito actualiza automáticamente el subtotal y total.
+- Agregar productos al carrito dado el comprador visualiza un producto disponible cuando selecciona la opción agregar al carrito entonces el sistema agrega el producto correctamente.
+- Modificar cantidad de productos dado que el comprador tiene productos agregados en el carrito cuando modifica la cantidad de un producto
+entonces el sistema actualiza automáticamente el subtotal y total de la compra.
+- Eliminar producto del carrito dado que el comprador posee productos en el carrito
+ cuando selecciona la opción de eliminar entonces el sistema elimina elimina producto y actualiza el total del carrito.
 
 
 ### US 06 - Confirmación de compra
@@ -69,10 +68,12 @@ Como comprador, quiero agregar productos al carrito y modificar sus cantidades, 
 Como comprador, quiero confirmar la compra de los productos seleccionados, para generar una orden de compra correctamente.
 
 #### Criterios de aceptación
-- El sistema genera una orden de compra.
-- El usuario puede visualizar el resumen antes de confirmar.
-- El sistema registra la compra realizada.
-- El sistema descuenta el stock correspondiente???
+-Confirmar compra correctamente dado que el comprador tiene productos cargados en el carrito
+ cuando confirma la compra
+entonces el sistema genera una orden de compra y registra la operación.
+- Visualizar resumen antes de confirmar dado que el comprador accede al proceso de compra cuando revisa el resumen del pedido
+ entonces el sistema muestra productos, cantidades y total final antes de confirmar.
+- Actualización de stock dado que la compra fue realizada exitosamente cuando el sistema procesa la orden entonces el stock de los productos comprados se actualiza automáticamente.
 
 
 ### US 07 - Historial de compras
@@ -80,9 +81,10 @@ Como comprador, quiero confirmar la compra de los productos seleccionados, para 
 Como usuario, quiero visualizar mi historial de compras, para consultar las operaciones realizadas anteriormente.
 
 #### Criterios de aceptación
-- El usuario puede acceder al historial de compras.
-- El sistema muestra fecha, productos y total de cada compra.
-- El historial se ordena cronológicamente????
+- Visualizar historial de compras dado que el usuario inició sesión en la plataforma
+ cuando accede a la sección “Historial de compras” entonces el sistema muestra todas las compras realizadas anteriormente.
+-Visualizar detalle de compras dado que el usuario consulta una compra realizada cuando selecciona una orden específica
+ entonces el sistema muestra fecha, productos comprados y total de la operación.
 
 
 ### US 08 - Visualización de productos
@@ -90,17 +92,22 @@ Como usuario, quiero visualizar mi historial de compras, para consultar las oper
 Como comprador, quiero visualizar el detalle de un producto, para conocer sus características antes de comprar.
 
 #### Criterios de aceptación
-- El sistema muestra descripción del producto.
-- El sistema muestra precio y disponibilidad.
-- El sistema muestra información actualizada del stock???
-
+- Ver detalle de producto dado que el comprador navega por la plataforma cuando selecciona un producto
+ entonces el sistema muestra nombre, descripción, precio y disponibilidad.
+- Mostrar disponibilidad de stock dado que el comprador accede al detalle de un producto
+ cuando consulta la información disponible
+ entonces el sistema muestra el stock actualizado del producto.
+- Producto sin stock dado que un producto no posee stock disponible
+ cuando el comprador visualiza el detalle entonces el sistema informa que el producto se encuentra agotado.
 
 ### US 09 - Resumen del carrito
 
 Como comprador, quiero visualizar el resumen del carrito antes de finalizar la compra, para verificar el total y los productos seleccionados.
 
 #### Criterios de aceptación
-- El sistema muestra listado de productos agregados.
-- El sistema muestra cantidades seleccionadas.
-- El sistema calcula el total de la compra.
-- El usuario puede continuar o cancelar la compra.
+-Visualizar resumen de compra dado que el comprador tiene productos agregados al carrito
+ cuando accede al resumen del carrito entonces el sistema muestra listado de productos, cantidades y subtotal.
+-Cálculo automático del total dado que existen productos cargados en el carrito cuando el comprador modifica cantidades o elimina productos entonces el sistema recalcula automáticamente el total de la compra.
+-Continuar o cancelar compra dado que el comprador visualiza el resumen del carrito
+ cuando decide continuar o cancelar la compra
+ entonces el sistema permite avanzar al proceso de pago o regresar a la tienda.
