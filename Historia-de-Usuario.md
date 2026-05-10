@@ -36,6 +36,8 @@ quiero iniciar sesión con mi correo electrónico y contraseña para acceder a m
 **CA- 03** Usuario no registrado dado que el usuario no posee una cuenta registrada cuando intenta iniciar sesión entonces el sistema informa que el usuario no existe y recomienda registrarse.
 
 
+***
+
 
 ### US 03 - Gestión de productos
 
