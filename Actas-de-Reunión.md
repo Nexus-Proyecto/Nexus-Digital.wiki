@@ -1,4 +1,4 @@
-# Actas de Reunión
+# Actas de Reunión (Proyecto Integrador II)
 
 ## **Reunión N°: 1 - Nexus Digital**
 
