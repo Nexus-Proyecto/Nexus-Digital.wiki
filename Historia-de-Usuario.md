@@ -1,6 +1,7 @@
 ## Historias de Usuario
 
-En esta sección se presentan las historias de usuario del proyecto Nexus Digital, elaboradas a partir de los requerimientos funcionales definidos para el sistema.
+En esta sección se presentan las historias de usuario del proyecto Nexus Digital, elaboradas a partir de los requerimientos funcionales definidos para el sistema. Se adjunta link de US con: ID, título, historia completa, criterios de aceptación, prioridad y estimación en story points.
+
 
 
 
