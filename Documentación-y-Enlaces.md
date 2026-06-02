@@ -10,3 +10,5 @@
 | [Modelo Relacional](https://drive.google.com/file/d/1uXZnxk4U4N-OzKDAyu3SD1yH8kUcA5OI/view?usp=sharing)           | Representación lógica de la base de datos mediante tablas, claves primarias y claves foráneas derivadas del DER.         |
 | [Historia de Usuario](https://docs.google.com/spreadsheets/d/1T1rxQKX3y8JrRFF_o8DLHEWEdfMxHyzJ/edit?gid=1746160461#gid=1746160461)           |Cada historia describe una necesidad del usuario, junto con sus criterios de aceptación, permitiendo organizar y planificar las funcionalidades del proyecto. |
 [Diagrama de Clases](https://drive.google.com/file/d/1bcH-SrDyS8YlBs_HQU3bIjUseGbFU0jQ/view?usp=sharing)           | Representación gráfica de las clases de un sistema y sus relaciones en la programación orientada a objetos.         |
+|
+[Documentación Técnica](https://docs.google.com/document/d/1kfAUyjDRVYv7P3C70NIRSy51nqk_E4JX/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true)           | Documentación técnica describe la arquitectura del sistema, detallando la interacción entre el frontend desarrollado en Angular y el backend en Django REST Framework.       |
