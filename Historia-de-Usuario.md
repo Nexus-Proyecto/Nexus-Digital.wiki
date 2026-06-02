@@ -61,7 +61,7 @@ Como comprador, quiero buscar productos por nombre y aplicar filtros, para encon
 #### Criterios de aceptación
 **CA- 01** Búsqueda por nombre dado que el comprador accede al catálogo de productos cuando ingresa el nombre de un producto en el buscador entonces el sistema muestra resultados coincidentes.
 
-**CA- 02** Filtrado por categoría dado que el comprador visualiza productos disponibles cuando aplica un filtro por categoría entonces el sistema muestra únicamente productos de esa categoría.
+**CA- 02** Filtrado por palabra clave dado que el comprador visualiza productos disponibles cuando aplica un filtro por palabra clave entonces el sistema muestra únicamente productos con esa palabra.
 
 
 ***
