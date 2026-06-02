@@ -91,12 +91,17 @@ Aspectos a mejorar:
 ## Sprint Planning  
 **Horario:** 19:30 a 20:15  
 **Día:** 29/05/2026  
-**Formato:** virtual por Meet  
+**Formato:** virtual por Meet 
+---
+**Horario:** 19:30 a 21:30 
+**Día:** 01/06/2026  
+**Formato:** virtual por Meet
+ 
 
 ### Responsables  
 **Frontend:**  
-- María Agustina Alonzo (Scrum Master)  
-- Juan Ignacio Alonso  
+- María Agustina Alonzo   
+- Juan Ignacio Alonso (Scrum Master) 
 - Yohana Eugenia Grosso  
 
 **Backend:**  
@@ -126,7 +131,7 @@ Aspectos a mejorar:
 
 ## Daily Scrum  
 
-### Daily 1 - 22/05/2026  
+### Daily 1 - 28/05/2026  
 
 #### Trabajo realizado  
 - Se completó el flujo de autenticación (registro y login funcional).  
