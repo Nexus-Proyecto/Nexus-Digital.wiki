@@ -3,8 +3,7 @@
 ## Integrantes: 
 
 * Griselda Leonor Aguirre (Developer)
-* Juan Ignacio Alonso (Developer)
-* Maria Agustina Alonzo (Scrum Master)
+* Juan Ignacio Alonso (Scrum Master)
 * Yohana Eugenia Grosso (Developer)
 * Maria Soledad Scarlata (Developer)
 * Augusto Andrés Raffaeli (Developer)
