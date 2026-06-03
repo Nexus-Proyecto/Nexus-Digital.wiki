@@ -12,4 +12,4 @@
 [Diagrama de Clases](https://drive.google.com/file/d/1bcH-SrDyS8YlBs_HQU3bIjUseGbFU0jQ/view?usp=sharing)           | Representación gráfica de las clases de un sistema y sus relaciones en la programación orientada a objetos.         |
 |[Documentación Técnica](https://docs.google.com/document/d/1kfAUyjDRVYv7P3C70NIRSy51nqk_E4JX/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true)           | Documentación técnica describe la arquitectura del sistema, detallando la interacción entre el frontend desarrollado en Angular y el backend en Django REST Framework.       |
 |[ABP Nexus Digital](https://docs.google.com/document/d/1ZOM7nHSe9unovzN2-tt4L0PLsrGpWCL3/edit?usp=sharing&ouid=114668432770852752745&rtpof=true&sd=true)           | Nexus Digital es un proyecto de Aprendizaje Basado en Proyectos (ABP) que integra Angular, Django REST Framework y MySQL para resolver una problemática real del comercio local.      |
-|[Poster ABP Nexus Digital]()           | Poster del ABP      |
+|[Poster ABP Nexus Digital](https://drive.google.com/file/d/1mgqCAaN7b1Eh6Fr5lDtGVk2QuHYyUiUZ/view?usp=sharing)           | Poster del ABP      |
